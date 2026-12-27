@@ -1,0 +1,8 @@
+2026-12-01 10:15:32 INFO auth: login user=aidar
+2026-12-01 10:16:05 ERROR auth: invalid password user=aidar
+2026-12-01 10:16:40 WARNING db: slow query 2.4s
+2026-12-01 10:17:12 ERROR db: connection lost host=db01
+2026-12-01 10:18:01 INFO auth: login user=madina
+2026-12-01 10:19:47 ERROR api: timeout endpoint=/orders
+2026-12-01 10:20:30 INFO api: request endpoint=/items
+2026-12-01 10:21:09 WARNING auth: 3 failed attempts user=ermek
