@@ -8,8 +8,8 @@ else:
         sum += n % 10   
         count = count + 1
         n //= 10              
-    print("Сумма цифр:", sum)
-    print("Количество цифр:", count)
+    print(f"Сумма цифр: {sum}")
+    print(f"Количество цифр: {count}")
 
 
 
