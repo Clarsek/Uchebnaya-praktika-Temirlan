@@ -1,9 +1,15 @@
-primes = []
-for number in range(2, 51):
-    for divider in range(2, int(number ** 0.5) + 1):
-        if number % divider == 0:
-            break              # найден делитель: число составное
-    else:
-        primes.append(number)
-print(primes)
-print("Количество:", len(primes))
+# Вложенные циклы и условия: вывести все простые числа до 50
+kolvo = 0
+for num in range(2, 51):
+    nat = True
+
+    for i in range(2, num):
+        if num % i == 0:
+            nat = False
+            break
+
+    if nat:
+        print(num)
+        kolvo = kolvo + 1
+        
+print(f" Количество простых чисел: {kolvo}")
