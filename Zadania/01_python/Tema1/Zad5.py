@@ -1,9 +1,15 @@
-number = 48275
-digit_sum = 0
-digit_count = 0
-while number > 0:
-    digit_sum += number % 10   # последняя цифра
-    digit_count += 1
-    number //= 10              # отбросить последнюю цифру
-print("Сумма цифр:", digit_sum)
-print("Количество цифр:", digit_count)
+n = int(input("Введите натуральное число: "))
+if n <= 0:
+    print("Error")
+else:
+    sum = 0
+    count = 0
+    while n > 0:
+        sum += n % 10   
+        count = count + 1
+        n //= 10              
+    print("Сумма цифр:", sum)
+    print("Количество цифр:", count)
+
+
+
