@@ -1,9 +1,20 @@
-for amount in (8500, 10000, 25000, 50000):
-    if amount >= 50000:
-        discount = 10
-    elif amount >= 10000:
-        discount = 5
+amount = float(input("Введите сумму покупки: "))
+
+if amount < 0:
+    print("Error!!!!!")
+else:
+    if amount >= 10000:
+        discount_percent = 10
+    elif amount >= 5000:
+        discount_percent = 5
+    elif amount >= 1000:
+        discount_percent = 1
     else:
-        discount = 0
-    total = amount * (100 - discount) / 100
-    print(f"{amount} тенге -> скидка {discount} %, к оплате {total:.0f} тенге")
+        discount_percent = 0
+
+    
+    discount_sum = amount * discount_percent / 100
+    total = amount - discount_sum
+
+    print(f"Скидка: {discount_percent} % ({discount_sum})")
+    print(f"К оплате: {total}")
