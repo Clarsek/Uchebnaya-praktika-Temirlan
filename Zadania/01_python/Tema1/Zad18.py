@@ -1,8 +1,17 @@
-found = []
-for a in range(1, 10):
-    for b in range(10):
-        for c in range(10):
-            number = 100 * a + 10 * b + c
-            if a ** 3 + b ** 3 + c ** 3 == number:
-                found.append(number)
-print(found, "сумма:", sum(found))
+sum = 0
+a = 1
+while a <= 9:
+    b = 0
+    while b <= 9:
+        c = 0
+        while c <= 9:
+            num = a * 100 + b * 10 + c
+            cubes = a * a * a + b * b * b + c * c * c
+            if num == cubes:
+                print(num)
+                sum = sum + num
+            c = c + 1
+        b = b + 1
+    a = a + 1
+
+print("sum =", sum)
